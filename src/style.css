@@ -1,0 +1,27 @@
+:root{--bg:#f7f8fa;--card:#ffffff;--muted:#6b7280;--accent:#2563eb;--danger:#ef4444}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Roboto,system-ui,-apple-system,Helvetica,Arial;background:var(--bg);color:#111}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:linear-gradient(90deg,#0f172a,#0b1220);color:#fff}
+.topbar h1{margin:0;font-size:18px}
+.topbar nav a{color:rgba(255,255,255,0.9);text-decoration:none;margin-left:12px}
+.container{padding:20px;max-width:1100px;margin:20px auto}
+.card{background:var(--card);border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(16,24,40,0.05);margin-bottom:16px}
+.flex{display:flex;gap:12px}
+.kpis{display:flex;gap:12px;flex-wrap:wrap}
+.kpi{flex:1;min-width:150px;padding:12px;border-radius:8px;background:linear-gradient(180deg,#fff,#f8fafc);box-shadow:0 1px 2px rgba(0,0,0,0.03)}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:10px;text-align:left;border-bottom:1px solid #eef2f7}
+.filter-row{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+.btn{background:var(--accent);color:white;padding:8px 10px;border-radius:6px;border:0;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--accent);border:1px solid rgba(37,99,235,0.15)}
+.btn.danger{background:var(--danger)}
+.small{font-size:13px;color:var(--muted)}
+.area-item{display:flex;justify-content:space-between;align-items:center;padding:8px;border-radius:6px;border:1px solid #eef2f7;margin-bottom:8px}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{padding:8px;border-left:3px solid #e6e9ef;margin-left:8px;margin-bottom:8px}
+.status-pill{padding:6px 8px;border-radius:999px;font-size:12px}
+.status-EN_PROGRESO{background:#e0f2fe;color:#075985}
+.status-COMPLETADA{background:#ecfccb;color:#065f46}
+.status-VENCIDA{background:#ff0000;color:#ffffff}
+.status-NUEVA{background:#00ffe5;color:#065f46}
+.status-ASIGNADA{background:#00ff2f;color:#065f46}
